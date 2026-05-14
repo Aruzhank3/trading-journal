@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trading Journal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Trading Journal</h1>
+
+        <h2 id="totalBalance">Total Balance: 0$</h2>
+
+        <h3 id="stats">Trades: 0 | Winrate: 0%</h3>
+
+        <input type="text" id="pair" placeholder="Pair (ex. XAUUSD)">
+        <input type="number" id="profit" placeholder="Profit / Loss">
+        <input type="text" id="note" placeholder="Why did you enter?">
+
+        <button onclick="addTrade()">Add Trade</button>
+
+        <ul id="tradeList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
